@@ -1,0 +1,31 @@
+include prompt
+
+section#education.section
+  +prompt('~', 'cat education.log')
+  .education-list
+    .education-item
+      .edu-header
+        span.timestamp [2021]
+        span.institution Moscow Financial and Industrial University
+        span.degree Higher Education
+      .edu-description
+        p > Specialized in information technologies and business processes
+
+    .education-item
+      .edu-header
+        span.timestamp [2020]
+        span.institution Hexlet
+        span.degree Frontend Development Course
+      .edu-description
+        p > Intensive web development program
+        p > JavaScript, React, modern development practices
+
+    .education-item
+      .edu-header
+        span.timestamp [2019-2024]
+        span.institution Self-Education
+        span.degree Continuous Learning
+      .edu-description
+        p > Various online courses in web development
+        p > Cybersecurity and system administration
+        p > UX/UI Design and modern web technologies

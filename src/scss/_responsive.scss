@@ -1,0 +1,63 @@
+// Responsive Design
+@media (max-width: 768px) {
+  .terminal-container {
+    margin: 10px;
+    border-radius: 6px;
+  }
+
+  .terminal-content {
+    padding: 15px;
+  }
+
+  .ascii-art pre {
+    font-size: 8px;
+    line-height: 1;
+  }
+
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .job-header {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .project-card {
+    padding: 15px;
+  }
+
+  body {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .terminal-header {
+    padding: 8px 15px;
+  }
+
+  .terminal-title {
+    font-size: 10px;
+  }
+
+  .control {
+    width: 10px;
+    height: 10px;
+  }
+
+  .ascii-art pre {
+    font-size: 6px;
+  }
+
+  .contact-item {
+    flex-direction: column;
+
+    .label {
+      width: auto;
+      margin-bottom: 3px;
+    }
+  }
+}

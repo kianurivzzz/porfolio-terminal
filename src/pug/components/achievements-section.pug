@@ -1,0 +1,21 @@
+include prompt
+
+section#achievements.section
+  +prompt('~', 'cat achievements.txt')
+  .achievements-grid
+    .achievement-item
+      span.icon 🏆
+      span.metric 15+
+      span.description Completed Projects
+    .achievement-item
+      span.icon 💯
+      span.metric 100%
+      span.description Projects in Production
+    .achievement-item
+      span.icon 👥
+      span.metric 3
+      span.description Team Members Led
+    .achievement-item
+      span.icon ⭐
+      span.metric 4+
+      span.description Years Experience

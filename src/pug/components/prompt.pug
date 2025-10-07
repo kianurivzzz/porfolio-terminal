@@ -1,0 +1,13 @@
+mixin prompt(path, command, showCursor)
+  .prompt
+    span.user nikita@portfolio
+    span.separator :
+    span.path= path || '~'
+    span.dollar $
+    if command
+      if command === 'npm start'
+        span.command.typing-animation npm start
+      else
+        span.command= command
+    if showCursor
+      span.cursor _

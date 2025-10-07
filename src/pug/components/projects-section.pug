@@ -1,0 +1,124 @@
+include prompt
+
+section#projects.section
+  +prompt('~/projects', 'find . -name "*.project" -type f')
+  .projects-grid
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name zvonilka.project
+        span.modified 2024-10-07
+      .project-details
+        p.description Voice calling service for instant browser-based calls without registration
+        .tech-stack Django, WebRTC, Docker, Vue, Nuxt
+        a.project-link(href="https://zvonilka.online" target="_blank") [VIEW_DEMO]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name stdout_media.project
+        span.modified 2024-08-15
+      .project-details
+        p.description Educational platform for IT specialists with custom CMS, articles and guides
+        .tech-stack React, TypeScript, Node.js
+        a.project-link(href="https://stdout.media" target="_blank") [VIEW_DEMO]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name shkaf.project
+        span.modified 2024-07-20
+      .project-details
+        p.description Service for renting and buying goods from vending machines
+        .tech-stack Telegram, Aiogram, PostgreSQL, Django, React, TypeScript
+        a.project-link(href="https://t.me/Shkaf_app_bot" target="_blank") [TELEGRAM_BOT]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name cashcow.project
+        span.modified 2024-06-10
+      .project-details
+        p.description Service for data exchange between companies and clients
+        .tech-stack Telegram, Aiogram, PostgreSQL, Django, React, TypeScript
+        a.project-link(href="https://t.me/CashCowApp_bot" target="_blank") [TELEGRAM_BOT]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name pwstore.project
+        span.modified 2024-05-12
+      .project-details
+        p.description PlayStation game purchasing service via Telegram bot
+        .tech-stack Telegram, Telegraf, Admin.js, PostgreSQL, Express, Vue.js
+        a.project-link(href="https://t.me/PWStorebot" target="_blank") [TELEGRAM_BOT]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name fake_data_api.project
+        span.modified 2024-04-25
+      .project-details
+        p.description REST API for generating test data with Swagger documentation
+        .tech-stack Python, FastAPI
+        a.project-link(href="https://fake-data-api-kianurivzzz.vercel.app/docs" target="_blank") [VIEW_API]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name symbols.project
+        span.modified 2024-04-18
+      .project-details
+        p.description Text analytics service with visualization and Canvas rendering
+        .tech-stack HTML5, CSS3, JavaScript, Canvas
+        a.project-link(href="https://kianurivzzz.github.io/symbols/" target="_blank") [VIEW_DEMO]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name kurkod.project
+        span.modified 2024-03-15
+      .project-details
+        p.description Simple and convenient QR code generation service
+        .tech-stack HTML5, CSS3, JavaScript
+        a.project-link(href="https://kianurivzzz.github.io/kurkod/" target="_blank") [VIEW_DEMO]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name easycode.project
+        span.modified 2024-02-08
+      .project-details
+        p.description Employee skills assessment and salary calculation service
+        .tech-stack Express, Vue.js, PostgreSQL
+        a.project-link(href="#" target="_blank") [PRIVATE]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name reminder_bot.project
+        span.modified 2024-01-20
+      .project-details
+        p.description Telegram bot for creating and managing reminders
+        .tech-stack Python, Aiogram, PostgreSQL
+        a.project-link(href="#" target="_blank") [PRIVATE]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name re_sume.project
+        span.modified 2024-01-05
+      .project-details
+        p.description Resume analysis service using neural network with AI-powered insights
+        .tech-stack React, TypeScript, Django, Python, PostgreSQL, Docker, CI/CD
+        a.project-link(href="#" target="_blank") [PRIVATE]
+
+    .project-card
+      .file-info
+        span.icon 📁
+        span.name violation_bot.project
+        span.modified 2023-12-15
+      .project-details
+        p.description Bot for automatic violation tracking and reporting
+        .tech-stack Python, Aiogram, PostgreSQL
+        a.project-link(href="#" target="_blank") [PRIVATE]

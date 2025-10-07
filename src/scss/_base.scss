@@ -1,0 +1,15 @@
+// Reset and Base
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Fira Code', monospace;
+  background: var(--black);
+  color: var(--neon-green);
+  overflow-x: hidden;
+  line-height: 1.6;
+  font-size: 14px;
+}

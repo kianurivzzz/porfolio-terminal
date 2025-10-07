@@ -1,0 +1,26 @@
+include prompt
+
+section#contact.section
+  +prompt('~', './contact.sh')
+  .contact-info
+    .contact-item
+      span.label > email:
+      span.value hello@nkarasyov.ru
+    .contact-item
+      span.label > telegram:
+      span.value @nkarasyov
+    .contact-item
+      span.label > github:
+      span.value github.com/kianurivzzz
+    .contact-item
+      span.label > linkedin:
+      span.value linkedin.com/in/nkarasyov
+    .contact-item
+      span.label > phone_ru:
+      span.value +7 (993) 077-90-84
+    .contact-item
+      span.label > phone_vn:
+      span.value +84 (357) 20-54-53
+
+  .command-line
+    +prompt('~', '', true)

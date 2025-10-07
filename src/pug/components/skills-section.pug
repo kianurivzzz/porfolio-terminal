@@ -1,0 +1,58 @@
+include prompt
+
+section#skills.section
+  +prompt('~', 'ls -la /skills/')
+  .skills-grid
+    .skill-category
+      .file-header drwxr-xr-x languages/
+      .skill-list
+        .skill-item
+          span.icon 📄
+          span.name javascript.js
+        .skill-item
+          span.icon 📄
+          span.name typescript.ts
+        .skill-item
+          span.icon 📄
+          span.name html5.html
+        .skill-item
+          span.icon 📄
+          span.name css3.css
+
+    .skill-category
+      .file-header drwxr-xr-x frameworks/
+      .skill-list
+        .skill-item
+          span.icon 📄
+          span.name react.jsx
+        .skill-item
+          span.icon 📄
+          span.name vue.vue
+        .skill-item
+          span.icon 📄
+          span.name next.js
+        .skill-item
+          span.icon 📄
+          span.name nuxt.js
+
+    .skill-category
+      .file-header drwxr-xr-x tools/
+      .skill-list
+        .skill-item
+          span.icon 📄
+          span.name webpack.config
+        .skill-item
+          span.icon 📄
+          span.name vite.config
+        .skill-item
+          span.icon 📄
+          span.name docker.yml
+        .skill-item
+          span.icon 📄
+          span.name jest.test
+        .skill-item
+          span.icon 📄
+          span.name cypress.spec
+        .skill-item
+          span.icon 📄
+          span.name figma.design
