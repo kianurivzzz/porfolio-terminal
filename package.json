@@ -1,0 +1,19 @@
+{
+  "name": "cyberpunk-portfolio",
+  "version": "1.0.0",
+  "description": "Cyberpunk Terminal Portfolio for Nikita Karasyov",
+  "scripts": {
+    "dev": "parcel src/pug/index.pug --open",
+    "build": "parcel build src/pug/index.pug --dist-dir dist --public-url ./"
+  },
+  "devDependencies": {
+    "@parcel/transformer-pug": "^2.16.0",
+    "@parcel/transformer-sass": "^2.16.0",
+    "parcel": "^2.10.0",
+    "pug": "^3.0.2",
+    "sass": "^1.69.0"
+  },
+  "dependencies": {
+    "feather-icons": "^4.29.1"
+  }
+}

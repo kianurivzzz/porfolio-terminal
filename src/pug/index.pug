@@ -1,0 +1,389 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Nikita Karasyov | Frontend Developer
+    link(rel="stylesheet" href="../scss/main.scss")
+    link(rel="preconnect" href="https://fonts.googleapis.com")
+    link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+    link(href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet")
+
+  body
+    .matrix-bg
+
+    .terminal-container
+      .terminal-header
+        .window-controls
+          .control.close
+          .control.minimize
+          .control.maximize
+        .terminal-title Terminal - nikita@portfolio:~$
+
+      .terminal-content
+        section#boot.section
+          .prompt
+            span.user nikita@portfolio
+            span.separator :
+            span.path ~
+            span.dollar $
+            span.command.typing-animation npm start
+          .boot-sequence
+            .line.delay-1 > Initializing portfolio system...
+            .line.delay-2 > Loading developer profile...
+            .line.delay-3 > Connecting to skills database...
+            .line.delay-4 > [OK] System ready
+            .line.delay-5 > Welcome to Nikita Karasyov's portfolio
+
+        section#header.section
+          .ascii-art
+            pre.
+              ███╗   ██╗██╗██╗  ██╗██╗████████╗ █████╗
+              ████╗  ██║██║██║ ██╔╝██║╚══██╔══╝██╔══██╗
+              ██╔██╗ ██║██║█████╔╝ ██║   ██║   ███████║
+              ██║╚██╗██║██║██╔═██╗ ██║   ██║   ██╔══██║
+              ██║ ╚████║██║██║  ██╗██║   ██║   ██║  ██║
+              ╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝╚═╝   ╚═╝   ╚═╝  ╚═╝
+
+          .info-block
+            .prompt
+              span.user nikita@portfolio
+              span.separator :
+              span.path ~
+              span.dollar $
+              span.command cat about.txt
+            .content
+              p > Frontend Developer | 4+ years experience
+              p > Age: 25 | Born: January 29, 2000
+              p > Location: Moscow, Russia (currently in Vietnam)
+              p > Status: Available for new opportunities
+              p > Specialization: React, Vue.js, TypeScript, Next.js
+              p > "Create adaptive user interfaces with clean and scalable code"
+
+        section#skills.section
+          .prompt
+            span.user nikita@portfolio
+            span.separator :
+            span.path ~
+            span.dollar $
+            span.command ls -la /skills/
+          .skills-grid
+            .skill-category
+              .file-header drwxr-xr-x languages/
+              .skill-list
+                .skill-item
+                  span.icon 📄
+                  span.name javascript.js
+                .skill-item
+                  span.icon 📄
+                  span.name typescript.ts
+                .skill-item
+                  span.icon 📄
+                  span.name html5.html
+                .skill-item
+                  span.icon 📄
+                  span.name css3.css
+
+            .skill-category
+              .file-header drwxr-xr-x frameworks/
+              .skill-list
+                .skill-item
+                  span.icon 📄
+                  span.name react.jsx
+                .skill-item
+                  span.icon 📄
+                  span.name vue.vue
+                .skill-item
+                  span.icon 📄
+                  span.name next.js
+                .skill-item
+                  span.icon 📄
+                  span.name nuxt.js
+
+            .skill-category
+              .file-header drwxr-xr-x tools/
+              .skill-list
+                .skill-item
+                  span.icon 📄
+                  span.name webpack.config
+                .skill-item
+                  span.icon 📄
+                  span.name vite.config
+                .skill-item
+                  span.icon 📄
+                  span.name docker.yml
+                .skill-item
+                  span.icon 📄
+                  span.name jest.test
+                .skill-item
+                  span.icon 📄
+                  span.name cypress.spec
+                .skill-item
+                  span.icon 📄
+                  span.name figma.design
+
+        section#experience.section
+          .prompt
+            span.user nikita@portfolio
+            span.separator :
+            span.path ~
+            span.dollar $
+            span.command cat work_history.log
+          .experience-list
+            .job
+              .job-header
+                span.timestamp [Jan 2024 - Jun 2025]
+                span.company Luminary
+                span.position Frontend Developer
+              .job-description
+                p > B2B web application development with React & TypeScript
+                p > Created and maintained component library
+                p > Performance optimization and code quality improvements
+                p > Cross-functional team collaboration
+
+            .job
+              .job-header
+                span.timestamp [Mar 2022 - Dec 2023]
+                span.company EasyCode
+                span.position Frontend Developer
+              .job-description
+                p > Corporate HR system development
+                p > Interactive dashboards with Vue.js
+                p > Built responsive interfaces from Figma designs
+                p > Mentored junior developers and code reviews
+
+            .job
+              .job-header
+                span.timestamp [Jan 2021 - Feb 2022]
+                span.company BOTTEC
+                span.position Frontend Developer
+              .job-description
+                p > Led development of 11 projects from scratch
+                p > Team leadership and project coordination
+                p > Full-stack development with modern technologies
+                p > 100% projects successfully delivered to production
+
+        section#projects.section
+          .prompt
+            span.user nikita@portfolio
+            span.separator :
+            span.path ~/projects
+            span.dollar $
+            span.command find . -name "*.project" -type f
+          .projects-grid
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name zvonilka.project
+                span.modified 2024-10-07
+              .project-details
+                p.description Voice calling service for instant browser-based calls without registration
+                .tech-stack Django, WebRTC, Docker, Vue, Nuxt
+                a.project-link(href="https://zvonilka.online" target="_blank") [VIEW_DEMO]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name stdout_media.project
+                span.modified 2024-08-15
+              .project-details
+                p.description Educational platform for IT specialists with custom CMS, articles and guides
+                .tech-stack React, TypeScript, Node.js
+                a.project-link(href="https://stdout.media" target="_blank") [VIEW_DEMO]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name shkaf.project
+                span.modified 2024-07-20
+              .project-details
+                p.description Service for renting and buying goods from vending machines
+                .tech-stack Telegram, Aiogram, PostgreSQL, Django, React, TypeScript
+                a.project-link(href="https://t.me/Shkaf_app_bot" target="_blank") [TELEGRAM_BOT]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name cashcow.project
+                span.modified 2024-06-10
+              .project-details
+                p.description Service for data exchange between companies and clients
+                .tech-stack Telegram, Aiogram, PostgreSQL, Django, React, TypeScript
+                a.project-link(href="https://t.me/CashCowApp_bot" target="_blank") [TELEGRAM_BOT]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name pwstore.project
+                span.modified 2024-05-12
+              .project-details
+                p.description PlayStation game purchasing service via Telegram bot
+                .tech-stack Telegram, Telegraf, Admin.js, PostgreSQL, Express, Vue.js
+                a.project-link(href="https://t.me/PWStorebot" target="_blank") [TELEGRAM_BOT]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name fake_data_api.project
+                span.modified 2024-04-25
+              .project-details
+                p.description REST API for generating test data with Swagger documentation
+                .tech-stack Python, FastAPI
+                a.project-link(href="https://fake-data-api-kianurivzzz.vercel.app/docs" target="_blank") [VIEW_API]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name symbols.project
+                span.modified 2024-04-18
+              .project-details
+                p.description Text analytics service with visualization and Canvas rendering
+                .tech-stack HTML5, CSS3, JavaScript, Canvas
+                a.project-link(href="https://kianurivzzz.github.io/symbols/" target="_blank") [VIEW_DEMO]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name kurkod.project
+                span.modified 2024-03-15
+              .project-details
+                p.description Simple and convenient QR code generation service
+                .tech-stack HTML5, CSS3, JavaScript
+                a.project-link(href="https://kianurivzzz.github.io/kurkod/" target="_blank") [VIEW_DEMO]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name easycode.project
+                span.modified 2024-02-08
+              .project-details
+                p.description Employee skills assessment and salary calculation service
+                .tech-stack Express, Vue.js, PostgreSQL
+                a.project-link(href="#" target="_blank") [PRIVATE]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name reminder_bot.project
+                span.modified 2024-01-20
+              .project-details
+                p.description Telegram bot for creating and managing reminders
+                .tech-stack Python, Aiogram, PostgreSQL
+                a.project-link(href="#" target="_blank") [PRIVATE]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name re_sume.project
+                span.modified 2024-01-05
+              .project-details
+                p.description Resume analysis service using neural network with AI-powered insights
+                .tech-stack React, TypeScript, Django, Python, PostgreSQL, Docker, CI/CD
+                a.project-link(href="#" target="_blank") [PRIVATE]
+
+            .project-card
+              .file-info
+                span.icon 📁
+                span.name violation_bot.project
+                span.modified 2023-12-15
+              .project-details
+                p.description Bot for automatic violation tracking and reporting
+                .tech-stack Python, Aiogram, PostgreSQL
+                a.project-link(href="#" target="_blank") [PRIVATE]
+
+        section#education.section
+          .prompt
+            span.user nikita@portfolio
+            span.separator :
+            span.path ~
+            span.dollar $
+            span.command cat education.log
+          .education-list
+            .education-item
+              .edu-header
+                span.timestamp [2021]
+                span.institution Moscow Financial and Industrial University
+                span.degree Higher Education
+              .edu-description
+                p > Specialized in information technologies and business processes
+
+            .education-item
+              .edu-header
+                span.timestamp [2020]
+                span.institution Hexlet
+                span.degree Frontend Development Course
+              .edu-description
+                p > Intensive web development program
+                p > JavaScript, React, modern development practices
+
+            .education-item
+              .edu-header
+                span.timestamp [2019-2024]
+                span.institution Self-Education
+                span.degree Continuous Learning
+              .edu-description
+                p > Various online courses in web development
+                p > Cybersecurity and system administration
+                p > UX/UI Design and modern web technologies
+
+        section#achievements.section
+          .prompt
+            span.user nikita@portfolio
+            span.separator :
+            span.path ~
+            span.dollar $
+            span.command cat achievements.txt
+          .achievements-grid
+            .achievement-item
+              span.icon 🏆
+              span.metric 15+
+              span.description Completed Projects
+            .achievement-item
+              span.icon 💯
+              span.metric 100%
+              span.description Projects in Production
+            .achievement-item
+              span.icon 👥
+              span.metric 3
+              span.description Team Members Led
+            .achievement-item
+              span.icon ⭐
+              span.metric 4+
+              span.description Years Experience
+
+        section#contact.section
+          .prompt
+            span.user nikita@portfolio
+            span.separator :
+            span.path ~
+            span.dollar $
+            span.command ./contact.sh
+          .contact-info
+            .contact-item
+              span.label > email:
+              span.value hello@nkarasyov.ru
+            .contact-item
+              span.label > telegram:
+              span.value @nkarasyov
+            .contact-item
+              span.label > github:
+              span.value github.com/kianurivzzz
+            .contact-item
+              span.label > linkedin:
+              span.value linkedin.com/in/nkarasyov
+            .contact-item
+              span.label > phone_ru:
+              span.value +7 (993) 077-90-84
+            .contact-item
+              span.label > phone_vn:
+              span.value +84 (357) 20-54-53
+
+          .command-line
+            .prompt
+              span.user nikita@portfolio
+              span.separator :
+              span.path ~
+              span.dollar $
+              span.cursor _
+
+    script(src="../js/main.js")
