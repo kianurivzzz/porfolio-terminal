@@ -55,6 +55,7 @@
 // Terminal Content
 .terminal-content {
   padding: 20px;
+  padding-bottom: 240px; // Extra space for autocomplete dropdown (200px + 40px margin)
   min-height: calc(100vh - 100px);
 }
 

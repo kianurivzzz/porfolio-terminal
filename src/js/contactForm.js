@@ -121,8 +121,15 @@ function askNextField() {
 	const input = document.createElement('input');
 	input.type = 'text';
 	input.className = 'command-input contact-input';
-	input.autocomplete = 'off';
+	input.autocomplete = 'new-password';
 	input.autocapitalize = 'off';
+	input.autocorrect = 'off';
+	input.spellcheck = false;
+	input.setAttribute('data-form-type', 'other');
+	input.setAttribute('data-lpignore', 'true');
+	input.name = 'contact_' + Math.random().toString(36).substr(2, 9);
+	input.setAttribute('readonly', 'readonly');
+	setTimeout(() => input.removeAttribute('readonly'), 100);
 	input.placeholder = placeholder;
 	input.style.cssText = `
         background: transparent;

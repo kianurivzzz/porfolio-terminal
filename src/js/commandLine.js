@@ -12,6 +12,13 @@ function createNewCommandLine() {
 	// Available commands (description updates with current language)
 	const commands = [
 		{
+			command: 'cmd',
+			get description() {
+				return currentLanguage === 'ru' ? 'Показать список доступных команд' : 'Show available commands';
+			},
+			action: () => showCommandsList(commands),
+		},
+		{
 			command: 'lang --switch',
 			get description() {
 				return translations[currentLanguage].langSwitchDesc;
@@ -45,12 +52,19 @@ function createNewCommandLine() {
 	const input = document.createElement('input');
 	input.type = 'text';
 	input.className = 'command-input';
-	input.autocomplete = 'off';
+	input.autocomplete = 'new-password';
 	input.autocapitalize = 'off';
+	input.autocorrect = 'off';
+	input.spellcheck = false;
+	input.setAttribute('data-form-type', 'other');
+	input.setAttribute('data-lpignore', 'true');
+	input.name = 'cmd_' + Math.random().toString(36).substr(2, 9);
+	input.setAttribute('readonly', 'readonly');
+	setTimeout(() => input.removeAttribute('readonly'), 100);
 	input.placeholder =
 		currentLanguage === 'ru'
-			? "Введите 'lang' для команд..."
-			: "Type 'lang' for commands...";
+			? "Введите 'cmd' для списка команд..."
+			: "Type 'cmd' for commands list...";
 	input.style.cssText = `
         background: transparent;
         border: none;
@@ -232,9 +246,10 @@ function executeCommand(command, commands) {
 	} else if (command.trim() !== '') {
 		// Show error and create new command line
 		setTimeout(() => {
-			showCommandError(
-				`Command '${command}' not found. Type 'lang --switch' to change language.`
-			);
+			const errorMsg = currentLanguage === 'ru' 
+				? `Команда '${command}' не найдена. Введите 'cmd' для списка команд.`
+				: `Command '${command}' not found. Type 'cmd' for commands list.`;
+			showCommandError(errorMsg);
 			createNewCommandLine();
 		}, 100);
 	}
@@ -281,5 +296,53 @@ function showCommandError(error) {
 		terminalContent.insertBefore(errorDiv, currentCommandLine);
 	} else {
 		terminalContent.appendChild(errorDiv);
+	}
+}
+
+function showCommandsList(commands) {
+	const terminalContent = document.querySelector('.terminal-content');
+	const commandsDiv = document.createElement('div');
+	commandsDiv.style.cssText = `
+        margin-top: 10px;
+        margin-bottom: 15px;
+        padding: 15px;
+        border: 1px solid var(--neon-green);
+        border-radius: 5px;
+        background: rgba(0, 20, 20, 0.3);
+    `;
+
+	const title = currentLanguage === 'ru' ? 'Доступные команды:' : 'Available commands:';
+	const titleDiv = document.createElement('div');
+	titleDiv.style.cssText = `
+        color: var(--neon-green);
+        font-weight: 600;
+        margin-bottom: 10px;
+        font-size: 14px;
+    `;
+	titleDiv.textContent = title;
+	commandsDiv.appendChild(titleDiv);
+
+	commands.forEach(cmd => {
+		const cmdDiv = document.createElement('div');
+		cmdDiv.style.cssText = `
+            margin: 8px 0;
+            padding: 5px 0;
+            border-bottom: 1px solid rgba(0, 255, 65, 0.2);
+        `;
+		
+		cmdDiv.innerHTML = `
+            <div style="color: var(--electric-blue); font-weight: 500; margin-bottom: 2px;">${cmd.command}</div>
+            <div style="color: var(--white); font-size: 12px; opacity: 0.8; margin-left: 15px;">${cmd.description}</div>
+        `;
+		
+		commandsDiv.appendChild(cmdDiv);
+	});
+
+	// Insert before the current command line
+	const currentCommandLine = terminalContent.querySelector('.command-line');
+	if (currentCommandLine) {
+		terminalContent.insertBefore(commandsDiv, currentCommandLine);
+	} else {
+		terminalContent.appendChild(commandsDiv);
 	}
 }
