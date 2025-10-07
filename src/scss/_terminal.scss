@@ -50,6 +50,35 @@
   color: var(--white);
   font-weight: 500;
   font-size: 12px;
+  position: relative;
+  
+  &.glitch {
+    animation: glitch-title 8s infinite;
+    
+    &::before,
+    &::after {
+      content: attr(data-text);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    
+    &::before {
+      animation: glitch-1 1.5s infinite;
+      color: var(--cyber-pink);
+      z-index: -1;
+      opacity: 0.6;
+    }
+    
+    &::after {
+      animation: glitch-2 2s infinite;
+      color: var(--electric-blue);
+      z-index: -2;
+      opacity: 0.6;
+    }
+  }
 }
 
 // Terminal Content

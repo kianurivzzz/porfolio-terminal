@@ -5,17 +5,31 @@ html(lang="ru")
   body
     .matrix-bg
 
-    .terminal-container
+    main.terminal-container(role="main")
       include components/terminal-header
 
       .terminal-content
         include components/boot-section
-        include components/header-section
-        include components/skills-section
-        include components/experience-section
-        include components/projects-section
-        include components/education-section
-        include components/achievements-section
-        include components/contact-section
+        
+        section(role="region" aria-labelledby="about-heading")
+          include components/header-section
+        
+        section(role="region" aria-labelledby="skills-heading")
+          include components/skills-section
+        
+        section(role="region" aria-labelledby="experience-heading")
+          include components/experience-section
+        
+        section(role="region" aria-labelledby="projects-heading")
+          include components/projects-section
+        
+        section(role="region" aria-labelledby="education-heading")
+          include components/education-section
+        
+        section(role="region" aria-labelledby="achievements-heading")
+          include components/achievements-section
+        
+        footer(role="contentinfo")
+          include components/contact-section
 
     script(type="module" src="../js/main.js")

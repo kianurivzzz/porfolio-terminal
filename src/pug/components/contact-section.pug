@@ -5,22 +5,40 @@ section#contact.section
   .contact-info
     .contact-item
       span.label > email:
-      span.value hello@nkarasyov.ru
+      span.value
+        a(href="mailto:hello@nkarasyov.ru") hello@nkarasyov.ru
     .contact-item
       span.label > telegram:
-      span.value @nkarasyov
+      span.value
+        a(href="https://t.me/nkarasyov" target="_blank" rel="noopener noreferrer") @nkarasyov
     .contact-item
       span.label > github:
-      span.value github.com/kianurivzzz
+      span.value
+        a(href="https://github.com/kianurivzzz" target="_blank" rel="noopener noreferrer") github.com/kianurivzzz
     .contact-item
       span.label > linkedin:
-      span.value linkedin.com/in/nkarasyov
+      span.value
+        a(href="https://linkedin.com/in/nkarasyov" target="_blank" rel="noopener noreferrer") linkedin.com/in/nkarasyov
     .contact-item
       span.label > phone_ru:
-      span.value +7 (993) 077-90-84
+      span.value
+        a(href="tel:+79930779084") +7 (993) 077-90-84
     .contact-item
       span.label > phone_vn:
-      span.value +84 (357) 20-54-53
+      span.value
+        a(href="tel:+84357205453") +84 (357) 20-54-53
+    .contact-item
+      span.label > phone_hk:
+      span.value
+        a(href="tel:+85262257548") +852 (6225) 75-48
+    .contact-item
+      span.label > phone_th:
+      span.value
+        a(href="tel:+66985527631") +66985527631
+    .contact-item.privacy-link
+      span.label > privacy:
+      span.value
+        a(href="https://nkarasyov.space/privacy-policy" target="_blank" rel="noopener noreferrer") политика конфиденциальности
 
   .command-line
     +prompt('~', '', true)

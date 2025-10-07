@@ -339,6 +339,8 @@
     font-size: 24px;
     margin-bottom: 10px;
     display: block;
+    color: var(--neon-green);
+    stroke-width: 2;
   }
   
   .metric {
@@ -375,6 +377,25 @@
     .value {
       color: var(--white);
       flex: 1;
+      
+      a {
+        color: var(--cyber-pink);
+        text-decoration: none;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        
+        &:hover {
+          color: var(--neon-green);
+          text-shadow: 0 0 5px var(--neon-green);
+        }
+      }
+      
+    }
+    
+    &.privacy-link {
+      border-top: 1px solid rgba(0, 255, 65, 0.2);
+      margin-top: 15px;
+      padding-top: 15px;
     }
   }
 }

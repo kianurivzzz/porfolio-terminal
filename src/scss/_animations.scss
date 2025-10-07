@@ -110,6 +110,24 @@
   }
 }
 
+@keyframes glitch-title {
+  0%, 95%, 100% {
+    transform: translate(0);
+  }
+  
+  96% {
+    transform: translate(-1px, 0);
+  }
+  
+  97% {
+    transform: translate(1px, 0);
+  }
+  
+  98% {
+    transform: translate(-1px, 0);
+  }
+}
+
 // Sequential Animation Styles
 .section {
   opacity: 0;

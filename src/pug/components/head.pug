@@ -1,8 +1,183 @@
 head
   meta(charset="UTF-8")
   meta(name="viewport" content="width=device-width, initial-scale=1.0")
-  title Nikita Karasyov | Frontend Developer
-  link(rel="stylesheet" href="../scss/main.scss")
+  
+  // Dynamic title and meta (will be updated by JavaScript)
+  title Никита Карасёв | Frontend разработчик
+  meta(name="description" content="Никита Карасёв - Frontend разработчик с 5+ годами опыта. Специализируюсь на React, Vue.js, TypeScript, Next.js. Создаю адаптивные пользовательские интерфейсы с чистым кодом.")
+  meta(name="keywords" content="frontend разработчик, React, Vue.js, TypeScript, Next.js, веб-разработка, JavaScript, HTML, CSS, портфолио, Никита Карасёв")
+  meta(name="author" content="Никита Карасёв")
+  meta(name="robots" content="index, follow")
+  meta(name="googlebot" content="index, follow")
+  
+  // Language and localization
+  meta(name="language" content="ru")
+  link(rel="alternate" hreflang="ru" href="https://nkarasyov.ru/")
+  link(rel="alternate" hreflang="en" href="https://nkarasyov.ru/?lang=en")
+  link(rel="alternate" hreflang="x-default" href="https://nkarasyov.ru/")
+  
+  // Open Graph meta tags
+  meta(property="og:type" content="website")
+  meta(property="og:site_name" content="Никита Карасёв")
+  meta(property="og:title" content="Никита Карасёв | Frontend разработчик")
+  meta(property="og:description" content="Frontend разработчик с 5+ годами опыта. Специализируюсь на React, Vue.js, TypeScript, Next.js. Создаю адаптивные пользовательские интерфейсы.")
+  meta(property="og:url" content="https://nkarasyov.ru/")
+  meta(property="og:image" content="https://nkarasyov.ru/assets/images/android-chrome-512x512.png")
+  meta(property="og:image:alt" content="Никита Карасёв - Frontend разработчик")
+  meta(property="og:image:width" content="512")
+  meta(property="og:image:height" content="512")
+  meta(property="og:locale" content="ru_RU")
+  meta(property="og:locale:alternate" content="en_US")
+  
+  // Twitter Card meta tags
+  meta(name="twitter:card" content="summary_large_image")
+  meta(name="twitter:title" content="Никита Карасёв | Frontend разработчик")
+  meta(name="twitter:description" content="Frontend разработчик с 5+ годами опыта. Специализируюсь на React, Vue.js, TypeScript, Next.js.")
+  meta(name="twitter:image" content="https://nkarasyov.ru/assets/images/android-chrome-512x512.png")
+  meta(name="twitter:image:alt" content="Никита Карасёв - Frontend разработчик")
+  meta(name="twitter:creator" content="@nkarasyov")
+  meta(name="twitter:site" content="@nkarasyov")
+  
+  // Additional SEO meta tags
+  meta(name="theme-color" content="#64ffda")
+  meta(name="msapplication-TileColor" content="#1a1a2e")
+  meta(name="application-name" content="Никита Карасёв")
+  meta(name="apple-mobile-web-app-title" content="Никита Карасёв")
+  meta(name="apple-mobile-web-app-capable" content="yes")
+  meta(name="apple-mobile-web-app-status-bar-style" content="black-translucent")
+  
+  // Canonical URL
+  link(rel="canonical" href="https://nkarasyov.ru/")
+  
+  // Favicon and icons
+  link(rel="icon" type="image/x-icon" href="../assets/images/favicon.ico")
+  link(rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32x32.png")
+  link(rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon-16x16.png")
+  link(rel="apple-touch-icon" sizes="180x180" href="../assets/images/apple-touch-icon.png")
+  link(rel="manifest" href="../assets/images/site.webmanifest")
+  
+  // Preconnect for performance
   link(rel="preconnect" href="https://fonts.googleapis.com")
   link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+  link(rel="dns-prefetch" href="https://unpkg.com")
+  
+  // Fonts
   link(href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet")
+  
+  // Structured Data (JSON-LD)
+  script(type="application/ld+json").
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Никита Карасёв",
+      "alternateName": ["Nikita Karasyov", "Nikita Karasev"],
+      "jobTitle": "Frontend разработчик",
+      "description": "Frontend разработчик с 5+ годами опыта, специализирующийся на React, Vue.js, TypeScript, Next.js",
+      "url": "https://nkarasyov.ru/",
+      "image": "https://nkarasyov.ru/assets/images/apple-touch-icon.png",
+      "email": "hello@nkarasyov.ru",
+      "telephone": "+79930779084",
+      "birthDate": "2003-01-29",
+      "nationality": "Russian",
+      "knowsLanguage": ["ru", "en"],
+      "sameAs": [
+        "https://github.com/kianurivzzz",
+        "https://linkedin.com/in/nkarasyov",
+        "https://t.me/nkarasyov"
+      ],
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Luminary",
+        "description": "B2B веб-приложения"
+      },
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Frontend разработчик",
+        "description": "Разработка пользовательских интерфейсов с использованием современных технологий",
+        "skills": ["React", "Vue.js", "TypeScript", "Next.js", "JavaScript", "HTML", "CSS", "SCSS"]
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Московский финансово-промышленный университет \"Синергия\""
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "RU"
+      }
+    }
+  
+  // Performance and Core Web Vitals
+  link(rel="preload" href="../scss/main.scss" as="style")
+  link(rel="preload" href="../js/main.js" as="script")
+  
+  // Stylesheet
+  link(rel="stylesheet" href="../scss/main.scss")
+  
+  // Scripts
+  script(src="https://unpkg.com/feather-icons")
+  
+  // SEO and performance script
+  script.
+    // Update meta tags based on language
+    function updateSEOForLanguage(lang) {
+      const isRussian = lang === 'ru';
+      
+      // Update title
+      document.title = isRussian ? 
+        'Никита Карасёв | Frontend разработчик' : 
+        'Nikita Karasyov | Frontend Developer';
+      
+      // Update meta description
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) {
+        metaDesc.content = isRussian ?
+          'Никита Карасёв - Frontend разработчик с 5+ годами опыта. Специализируюсь на React, Vue.js, TypeScript, Next.js. Создаю адаптивные пользовательские интерфейсы с чистым кодом.' :
+          'Nikita Karasyov - Frontend Developer with 5+ years of experience. Specializing in React, Vue.js, TypeScript, Next.js. Creating adaptive user interfaces with clean and scalable code.';
+      }
+      
+      // Update Open Graph
+      const ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) {
+        ogTitle.content = isRussian ?
+          'Никита Карасёв | Frontend разработчик' :
+          'Nikita Karasyov | Frontend Developer';
+      }
+      
+      const ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) {
+        ogDesc.content = isRussian ?
+          'Frontend разработчик с 5+ годами опыта. Специализируюсь на React, Vue.js, TypeScript, Next.js. Создаю адаптивные пользовательские интерфейсы.' :
+          'Frontend Developer with 5+ years of experience. Specializing in React, Vue.js, TypeScript, Next.js. Creating adaptive user interfaces.';
+      }
+      
+      // Update Twitter Card
+      const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twitterTitle) {
+        twitterTitle.content = isRussian ?
+          'Никита Карасёв | Frontend разработчик' :
+          'Nikita Karasyov | Frontend Developer';
+      }
+      
+      const twitterDesc = document.querySelector('meta[name="twitter:description"]');
+      if (twitterDesc) {
+        twitterDesc.content = isRussian ?
+          'Frontend разработчик с 5+ годами опыта. Специализируюсь на React, Vue.js, TypeScript, Next.js.' :
+          'Frontend Developer with 5+ years of experience. Specializing in React, Vue.js, TypeScript, Next.js.';
+      }
+    }
+    
+    // Initialize SEO based on current language
+    document.addEventListener('DOMContentLoaded', function() {
+      // Detect language from URL or browser
+      const urlParams = new URLSearchParams(window.location.search);
+      const langFromUrl = urlParams.get('lang');
+      const browserLang = navigator.language || navigator.userLanguage;
+      const currentLang = langFromUrl || (browserLang.toLowerCase().startsWith('ru') ? 'ru' : 'en');
+      
+      updateSEOForLanguage(currentLang);
+      
+      // Listen for language changes
+      window.addEventListener('languageChanged', function(e) {
+        updateSEOForLanguage(e.detail.language);
+      });
+    });

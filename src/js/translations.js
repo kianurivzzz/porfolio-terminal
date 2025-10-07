@@ -13,8 +13,8 @@ export const translations = {
 
 		// About section
 		aboutAge: '> Frontend Developer | 4+ years experience',
-		aboutBorn: '> Age: 25 | Born: January 29, 2000',
-		aboutLocation: '> Location: Moscow, Russia (currently in Vietnam)',
+		aboutBorn: '> Age: 22 | Born: January 29, 2003',
+		aboutLocation: '> Location: All world',
 		aboutStatus: '> Status: Available for new opportunities',
 		aboutSpec: '> Specialization: React, Vue.js, TypeScript, Next.js',
 		aboutQuote:
@@ -66,6 +66,8 @@ export const translations = {
 		linkedin: '> linkedin:',
 		phoneRu: '> phone_ru:',
 		phoneVn: '> phone_vn:',
+		privacy: '> privacy:',
+		privacyText: 'privacy policy',
 
 		// Commands
 		langSwitch: 'lang --switch',
@@ -85,8 +87,8 @@ export const translations = {
 
 		// About section
 		aboutAge: '> Frontend разработчик | 4+ года опыта',
-		aboutBorn: '> Возраст: 25 | Родился: 29 января 2000',
-		aboutLocation: '> Локация: Москва, Россия (сейчас во Вьетнаме)',
+		aboutBorn: '> Возраст: 22 | Родился: 29 января 2003',
+		aboutLocation: '> Локация: Весь мир',
 		aboutStatus: '> Статус: Открыт к новым возможностям',
 		aboutSpec: '> Специализация: React, Vue.js, TypeScript, Next.js',
 		aboutQuote:
@@ -137,6 +139,8 @@ export const translations = {
 		linkedin: '> линкедин:',
 		phoneRu: '> телефон_рф:',
 		phoneVn: '> телефон_вн:',
+		privacy: '> privacy:',
+		privacyText: 'политика конфиденциальности',
 
 		// Commands
 		langSwitch: 'lang --switch',
@@ -166,6 +170,20 @@ export function switchLanguage() {
 
 	// Update all translatable elements
 	updateTranslations();
+
+	// Trigger SEO meta updates
+	window.dispatchEvent(new CustomEvent('languageChanged', {
+		detail: { language: currentLanguage }
+	}));
+
+	// Update URL without reload
+	const url = new URL(window.location);
+	if (currentLanguage === 'en') {
+		url.searchParams.set('lang', 'en');
+	} else {
+		url.searchParams.delete('lang');
+	}
+	window.history.pushState({}, '', url);
 
 	// Show success message
 	const terminalContent = document.querySelector('.terminal-content');
@@ -287,4 +305,7 @@ export function updateTranslations() {
 	contactItems[3].textContent = t.linkedin;
 	contactItems[4].textContent = t.phoneRu;
 	contactItems[5].textContent = t.phoneVn;
+	if (contactItems[6]) {
+		contactItems[6].textContent = t.privacy;
+	}
 }
