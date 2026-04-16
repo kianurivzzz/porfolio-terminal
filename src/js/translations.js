@@ -149,18 +149,15 @@ export const translations = {
 	},
 };
 
-// Detect browser language
-function detectBrowserLanguage() {
-	const browserLang = navigator.language || navigator.userLanguage;
-	// Check if browser language starts with 'ru' (ru, ru-RU, etc.)
-	if (browserLang.toLowerCase().startsWith('ru')) {
-		return 'ru';
+function detectLanguage() {
+	const urlParams = new URLSearchParams(window.location.search);
+	if (urlParams.get('lang') === 'en') {
+		return 'en';
 	}
-	// Default to English for all other languages
-	return 'en';
+	return 'ru';
 }
 
-export let currentLanguage = detectBrowserLanguage();
+export let currentLanguage = detectLanguage();
 
 export function switchLanguage() {
 	currentLanguage = currentLanguage === 'en' ? 'ru' : 'en';

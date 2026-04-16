@@ -171,8 +171,7 @@ head
       // Detect language from URL or browser
       const urlParams = new URLSearchParams(window.location.search);
       const langFromUrl = urlParams.get('lang');
-      const browserLang = navigator.language || navigator.userLanguage;
-      const currentLang = langFromUrl || (browserLang.toLowerCase().startsWith('ru') ? 'ru' : 'en');
+      const currentLang = langFromUrl === 'en' ? 'en' : 'ru';
       
       updateSEOForLanguage(currentLang);
       

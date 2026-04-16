@@ -1,0 +1,176 @@
+================================================================================
+           ПОЛНЫЙ ГАЙД ПО ДЕПЛОЮ НА ЧИСТЫЙ VPS (Ubuntu/Debian)
+================================================================================
+
+================================================================================
+1. ПЕРВИЧНАЯ НАСТРОЙКА СЕРВЕРА
+================================================================================
+
+# Обновляем систему
+sudo apt update && sudo apt upgrade -y
+
+# Устанавливаем необходимые пакеты
+sudo apt install -y git nginx curl
+
+================================================================================
+2. УСТАНОВКА NODE.JS (через nvm)
+================================================================================
+
+# Устанавливаем nvm
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+
+# Перезагружаем shell
+source ~/.bashrc
+
+# Устанавливаем Node.js
+nvm install 20
+nvm use 20
+
+# Проверяем
+node -v
+npm -v
+
+================================================================================
+3. КЛОНИРОВАНИЕ РЕПОЗИТОРИЯ
+================================================================================
+
+# Создаём директорию для сайтов
+sudo mkdir -p /var/www
+sudo chown $USER:$USER /var/www
+
+# Клонируем репо (замени URL на свой)
+cd /var/www
+git clone <URL_ТВОЕГО_РЕПОЗИТОРИЯ> portfolio
+cd portfolio
+
+================================================================================
+4. СБОРКА ПРОЕКТА
+================================================================================
+
+# Устанавливаем зависимости
+npm install
+
+# Собираем проект
+npm run build
+
+# После этого появится папка dist/ со статикой
+
+================================================================================
+5. НАСТРОЙКА NGINX
+================================================================================
+
+# Создаём конфиг
+sudo nano /etc/nginx/sites-available/portfolio
+
+# --- ВСТАВИТЬ ЭТОТ КОНФИГ (замени домен на свой) ---
+
+server {
+    listen 80;
+    server_name твой-домен.com www.твой-домен.com;
+
+    root /var/www/portfolio/dist;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    location ~* \.(js|css|png|jpg|jpeg|gif|ico|svg|woff|woff2)$ {
+        expires 30d;
+        add_header Cache-Control "public, immutable";
+    }
+
+    gzip on;
+    gzip_types text/plain text/css application/json application/javascript text/xml application/xml;
+}
+
+# --- КОНЕЦ КОНФИГА ---
+
+# Активируем сайт
+sudo ln -s /etc/nginx/sites-available/portfolio /etc/nginx/sites-enabled/
+
+# Удаляем дефолтный конфиг
+sudo rm /etc/nginx/sites-enabled/default
+
+# Проверяем конфиг на ошибки
+sudo nginx -t
+
+# Перезапускаем nginx
+sudo systemctl restart nginx
+
+================================================================================
+6. SSL С LET'S ENCRYPT
+================================================================================
+
+# Устанавливаем certbot
+sudo apt install -y certbot python3-certbot-nginx
+
+# Получаем сертификат (замени домены на свои)
+sudo certbot --nginx -d nkarasyov.ru -d www.nkarasyov.ru
+
+# Проверяем автообновление
+sudo certbot renew --dry-run
+
+================================================================================
+7. НАСТРОЙКА ФАЙРВОЛА (опционально)
+================================================================================
+
+sudo ufw allow 'Nginx Full'
+sudo ufw allow ssh
+sudo ufw enable
+
+================================================================================
+8. ОБНОВЛЕНИЕ САЙТА В БУДУЩЕМ
+================================================================================
+
+cd /var/www/portfolio
+git pull
+npm install
+npm run build
+
+# Nginx сам подхватит новые файлы, перезапуск не нужен
+
+================================================================================
+9. СКРИПТ ДЛЯ БЫСТРОГО ДЕПЛОЯ (опционально)
+================================================================================
+
+# Создать файл /var/www/portfolio/deploy.sh с содержимым:
+
+#!/bin/bash
+cd /var/www/portfolio
+git pull origin main
+npm install
+npm run build
+echo "Deployed at $(date)"
+
+# Сделать исполняемым:
+chmod +x deploy.sh
+
+# Запускать:
+./deploy.sh
+
+================================================================================
+КРАТКАЯ ПОСЛЕДОВАТЕЛЬНОСТЬ КОМАНД (копировать по порядку)
+================================================================================
+
+sudo apt update && sudo apt upgrade -y
+sudo apt install -y git nginx curl
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh | bash
+source ~/.bashrc
+nvm install 20
+sudo mkdir -p /var/www
+sudo chown $USER:$USER /var/www
+cd /var/www
+git clone <URL_РЕПОЗИТОРИЯ> portfolio
+cd portfolio
+npm install
+npm run build
+sudo nano /etc/nginx/sites-available/portfolio
+sudo ln -s /etc/nginx/sites-available/portfolio /etc/nginx/sites-enabled/
+sudo rm /etc/nginx/sites-enabled/default
+sudo nginx -t
+sudo systemctl restart nginx
+sudo apt install -y certbot python3-certbot-nginx
+sudo certbot --nginx -d твой-домен.com
+
+================================================================================

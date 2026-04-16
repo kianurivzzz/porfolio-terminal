@@ -1,0 +1,233 @@
+========================================
+ПОРТФОЛИО - НИКИТА КАРАСЁВ
+Сайт: https://nkarasyov.ru/
+========================================
+
+ЛИЧНАЯ ИНФОРМАЦИЯ
+-----------------
+Имя: Никита Карасёв (Nikita Karasyov / Nikita Karasev)
+Дата рождения: 29 января 2003
+Возраст: 22 (на момент создания портфолио)
+Национальность: Русский
+Языки: русский, английский
+Локация: Весь мир
+Статус: Открыт к новым возможностям
+
+Роль: Frontend разработчик | 4+ года опыта (в SEO указано 5+)
+Специализация: React, Vue.js, TypeScript, Next.js
+Девиз: "Создаю адаптивные пользовательские интерфейсы с чистым и масштабируемым кодом"
+
+
+КОНТАКТЫ
+--------
+Email: hello@nkarasyov.ru
+Telegram: @nkarasyov (https://t.me/nkarasyov)
+GitHub: github.com/kianurivzzz (https://github.com/kianurivzzz)
+LinkedIn: linkedin.com/in/nkarasyov (https://linkedin.com/in/nkarasyov)
+Телефон РФ: +7 (993) 077-90-84
+Телефон Вьетнам: +84 (357) 20-54-53
+Телефон Гонконг: +852 (6225) 75-48
+Телефон Таиланд: +66985527631
+Политика конфиденциальности: https://nkarasyov.space/privacy-policy
+
+
+НАВЫКИ (SKILLS)
+---------------
+Языки программирования:
+  - JavaScript
+  - TypeScript
+  - HTML5
+  - CSS3
+
+Фреймворки:
+  - React
+  - Vue.js
+  - Next.js
+  - Nuxt.js
+
+Инструменты:
+  - Webpack
+  - Vite
+  - Docker
+  - Jest
+  - Cypress
+  - Figma
+
+
+ОПЫТ РАБОТЫ
+------------
+
+1. Luminary — Frontend разработчик
+   Период: Январь 2024 - Июнь 2025
+   - Разработка B2B веб-приложений на React и TypeScript
+   - Создание и поддержка библиотеки компонентов
+   - Оптимизация производительности и качества кода
+   - Сотрудничество в кроссфункциональной команде
+
+2. EasyCode — Frontend разработчик
+   Период: Март 2022 - Декабрь 2023
+   - Разработка корпоративной HR системы
+   - Интерактивные дашборды на Vue.js
+   - Создание адаптивных интерфейсов по дизайну Figma
+   - Менторство младших разработчиков и код-ревью
+
+3. BOTTEC — Frontend разработчик
+   Период: Январь 2021 - Февраль 2022
+   - Руководил разработкой 11 проектов с нуля
+   - Лидерство команды и координация проектов
+   - Fullstack разработка с современными технологиями
+   - 100% проектов успешно запущены в продакшн
+
+
+ОБРАЗОВАНИЕ
+-----------
+
+1. Moscow Financial and Industrial University (МФПУ "Синергия")
+   Год: 2021
+   Степень: Высшее образование
+   - Специализация в области информационных технологий и бизнес-процессов
+
+2. Hexlet
+   Год: 2020
+   Курс: Frontend разработки
+   - Интенсивная программа веб-разработки
+   - JavaScript, React, современные практики разработки
+
+3. Self-Education (Самообразование)
+   Период: 2019-2024
+   Непрерывное обучение:
+   - Различные онлайн-курсы по веб-разработке
+   - Кибербезопасность и системное администрирование
+   - UX/UI дизайн и современные веб-технологии
+
+
+ДОСТИЖЕНИЯ
+----------
+- 15+ завершенных проектов
+- 100% проектов в продакшне
+- 3 участника команды под руководством
+- 4+ лет опыта
+
+
+ПРОЕКТЫ
+-------
+
+1. Zvonilka (zvonilka.project)
+   Дата: 2024-10-07
+   Описание: Voice calling service for instant browser-based calls without registration
+   Стек: Django, WebRTC, Docker, Vue, Nuxt
+   Ссылка: https://zvonilka.online
+
+2. stdout.media (stdout_media.project)
+   Дата: 2024-08-15
+   Описание: Educational platform for IT specialists with custom CMS, articles and guides
+   Стек: React, TypeScript, Node.js
+   Ссылка: https://stdout.media
+
+3. Shkaf (shkaf.project)
+   Дата: 2024-07-20
+   Описание: Service for renting and buying goods from vending machines
+   Стек: Telegram, Aiogram, PostgreSQL, Django, React, TypeScript
+   Ссылка: https://t.me/Shkaf_app_bot
+
+4. CashCow (cashcow.project)
+   Дата: 2024-06-10
+   Описание: Service for data exchange between companies and clients
+   Стек: Telegram, Aiogram, PostgreSQL, Django, React, TypeScript
+   Ссылка: https://t.me/CashCowApp_bot
+
+5. PWStore (pwstore.project)
+   Дата: 2024-05-12
+   Описание: PlayStation game purchasing service via Telegram bot
+   Стек: Telegram, Telegraf, Admin.js, PostgreSQL, Express, Vue.js
+   Ссылка: https://t.me/PWStorebot
+
+6. Fake Data API (fake_data_api.project)
+   Дата: 2024-04-25
+   Описание: REST API for generating test data with Swagger documentation
+   Стек: Python, FastAPI
+   Ссылка: https://fake-data-api-kianurivzzz.vercel.app/docs
+
+7. Symbols (symbols.project)
+   Дата: 2024-04-18
+   Описание: Text analytics service with visualization and Canvas rendering
+   Стек: HTML5, CSS3, JavaScript, Canvas
+   Ссылка: https://kianurivzzz.github.io/symbols/
+
+8. Kurkod (kurkod.project)
+   Дата: 2024-03-15
+   Описание: Simple and convenient QR code generation service
+   Стек: HTML5, CSS3, JavaScript
+   Ссылка: https://kianurivzzz.github.io/kurkod/
+
+9. EasyCode (easycode.project)
+   Дата: 2024-02-08
+   Описание: Employee skills assessment and salary calculation service
+   Стек: Express, Vue.js, PostgreSQL
+   Доступ: PRIVATE
+
+10. Reminder Bot (reminder_bot.project)
+    Дата: 2024-01-20
+    Описание: Telegram bot for creating and managing reminders
+    Стек: Python, Aiogram, PostgreSQL
+    Доступ: PRIVATE
+
+11. Re:Sume (re_sume.project)
+    Дата: 2024-01-05
+    Описание: Resume analysis service using neural network with AI-powered insights
+    Стек: React, TypeScript, Django, Python, PostgreSQL, Docker, CI/CD
+    Доступ: PRIVATE
+
+12. Violation Bot (violation_bot.project)
+    Дата: 2023-12-15
+    Описание: Bot for automatic violation tracking and reporting
+    Стек: Python, Aiogram, PostgreSQL
+    Доступ: PRIVATE
+
+
+SEO / META ИНФОРМАЦИЯ
+---------------------
+Title (RU): Никита Карасёв | Frontend разработчик
+Title (EN): Nikita Karasyov | Frontend Developer
+
+Description (RU): Никита Карасёв - Frontend разработчик с 5+ годами опыта. Специализируюсь на React, Vue.js, TypeScript, Next.js. Создаю адаптивные пользовательские интерфейсы с чистым кодом.
+Description (EN): Nikita Karasyov - Frontend Developer with 5+ years of experience. Specializing in React, Vue.js, TypeScript, Next.js. Creating adaptive user interfaces with clean and scalable code.
+
+Keywords: frontend разработчик, React, Vue.js, TypeScript, Next.js, веб-разработка, JavaScript, HTML, CSS, портфолио, Никита Карасёв
+
+OG Image: https://nkarasyov.ru/assets/images/android-chrome-512x512.png
+Canonical URL: https://nkarasyov.ru/
+Twitter: @nkarasyov
+Theme color: #64ffda
+
+Structured Data (JSON-LD):
+  @type: Person
+  name: Никита Карасёв
+  alternateName: Nikita Karasyov, Nikita Karasev
+  jobTitle: Frontend разработчик
+  birthDate: 2003-01-29
+  worksFor: Luminary (B2B веб-приложения)
+  alumniOf: Московский финансово-промышленный университет "Синергия"
+  skills: React, Vue.js, TypeScript, Next.js, JavaScript, HTML, CSS, SCSS
+
+
+ДИЗАЙН И СТИЛИСТИКА САЙТА
+--------------------------
+Тема: Terminal/CLI стилизация (хакерский терминал)
+Шрифт: Fira Code (Google Fonts)
+Фон: Matrix-style анимация
+Заголовок терминала: "Terminal - nikita@portfolio:~$"
+Prompt формат: nikita@portfolio:~$
+Эффект: Glitch-эффект на заголовке, typing-animation
+Иконки: Feather Icons
+Цветовая тема: неоновый зеленый (#64ffda) на темном фоне (#1a1a2e)
+Язык по умолчанию: определяется по браузеру (ru/en)
+
+Ассеты:
+  - favicon.ico
+  - favicon-16x16.png
+  - favicon-32x32.png
+  - apple-touch-icon.png (180x180)
+  - android-chrome-192x192.png
+  - android-chrome-512x512.png
+  - site.webmanifest

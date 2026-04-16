@@ -1,0 +1,121 @@
+КОМАНДЫ ДЛЯ ДЕПЛОЯ САЙТА НА СЕРВЕР nkarasyov.ru
+==================================================
+
+-------------------------
+
+# 1. Создать бэкап старого сайта
+cd /var/www/
+sudo cp -r nkarasyov.ru nkarasyov.ru.backup.$(date +%Y%m%d_%H%M%S)
+
+# 2. Клонировать репозиторий во временную папку
+sudo git clone https://github.com/kianurivzzz/porfolio-terminal.git temp_site
+
+# 3. Перейти в директорию сайта и очистить её
+cd nkarasyov.ru
+sudo find . -maxdepth 1 -not -name '.' -not -name '..' -exec rm -rf {} \;
+
+# 4. Переместить файлы из dist репозитория
+sudo mv ../temp_site/dist/* .
+
+# 5. Удалить временную папку
+sudo rm -rf ../temp_site
+
+# 6. Установить правильные права доступа
+sudo chown -R www-data:www-data .
+sudo chmod -R 755 .
+
+# 7. Перезагрузить nginx
+sudo systemctl reload nginx
+
+# 8. Проверить статус nginx
+sudo systemctl status nginx
+
+# 9. Проверить сайт
+curl -I https://nkarasyov.ru
+
+
+СПОСОБ 3: Через scp (если есть локальный доступ)
+-----------------------------------------------
+
+# На локальной машине (где собран проект):
+tar -czf website.tar.gz -C dist .
+scp website.tar.gz root@193.17.92.73:/tmp/
+
+# На сервере:
+cd /var/www/
+sudo cp -r nkarasyov.ru nkarasyov.ru.backup.$(date +%Y%m%d_%H%M%S)
+cd nkarasyov.ru
+sudo find . -maxdepth 1 -not -name '.' -not -name '..' -exec rm -rf {} \;
+sudo tar -xzf /tmp/website.tar.gz -C .
+sudo chown -R www-data:www-data .
+sudo chmod -R 755 .
+sudo systemctl reload nginx
+rm /tmp/website.tar.gz
+
+
+БЫСТРОЕ ОБНОВЛЕНИЕ (без бэкапа)
+===============================
+
+# Перейти в директорию сайта
+cd /var/www/nkarasyov.ru
+
+# Скачать обновлённую версию с GitHub
+sudo rm -rf ../temp_site
+sudo git clone https://github.com/kianurivzzz/porfolio-terminal.git ../temp_site
+
+# Очистить текущую директорию
+sudo find . -maxdepth 1 -not -name '.' -not -name '..' -exec rm -rf {} \;
+
+# Переместить новые файлы
+sudo mv ../temp_site/dist/* .
+
+# Удалить временную папку
+sudo rm -rf ../temp_site
+
+# Установить права
+sudo chown -R www-data:www-data .
+sudo chmod -R 755 .
+
+# Перезагрузить nginx
+sudo systemctl reload nginx
+
+# Проверить
+curl -I https://nkarasyov.ru
+
+
+ДОПОЛНИТЕЛЬНЫЕ КОМАНДЫ
+======================
+
+# Просмотр логов nginx (если что-то не работает)
+sudo tail -f /var/log/nginx/error.log
+sudo tail -f /var/log/nginx/access.log
+
+# Проверка конфигурации nginx
+sudo nginx -t
+
+# Проверка размера директории
+du -sh /var/www/nkarasyov.ru
+
+# Просмотр содержимого директории
+ls -la /var/www/nkarasyov.ru
+
+# Проверка доступности сайта
+curl -I https://nkarasyov.ru
+curl https://nkarasyov.ru
+
+# Восстановление из бэкапа (если что-то пошло не так)
+cd /var/www/
+sudo rm -rf nkarasyov.ru
+sudo mv nkarasyov.ru.backup.YYYYMMDD_HHMMSS nkarasyov.ru
+sudo systemctl reload nginx
+
+
+ИНФОРМАЦИЯ О СЕРВЕРЕ
+====================
+IP: 193.17.92.73
+Домен: nkarasyov.ru
+Директория сайта: /var/www/nkarasyov.ru
+Конфиг nginx: /etc/nginx/sites-available/nkarasyov.ru
+SSL: Let's Encrypt (автоматически настроен)
+
+Репозиторий: https://github.com/kianurivzzz/porfolio-terminal.git
